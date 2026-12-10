@@ -44,7 +44,7 @@ async function loadMenuData() {
             const secId = secDoc.id;
             const secData = secDoc.data();
             const secName = secData.name;
-            const secImage = "images/meall2.jpg"; // صورة افتراضية لو مفيش
+            const secImage = "images/meal2.jpg"; // صورة افتراضية لو مفيش
 
             // 2. إنشاء هيكل الـ section بناءً على تصميمك في الـ HTML
             const sectionDiv = document.createElement("div");
